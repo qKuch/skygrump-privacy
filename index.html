@@ -13,20 +13,22 @@ a{color:#fff}
 <nav><a href="#en">English</a> · <a href="#de">Deutsch</a> · <a href="#ro">Română</a></nav>
 <div class="card" id="en" lang="en">
 <h1>SkyGrump Privacy Policy</h1>
-<p class="date">Effective date: 2 November 2026</p>
+<p class="date">Effective date: 15 December 2026</p>
 <p>SkyGrump (&quot;the app&quot;) is a weather app made by an independent developer, Teodor. Contact: qkuchdev@gmail.com</p>
 <h2>In short</h2>
-<p>SkyGrump has no accounts, no ads, no analytics and no tracking. The developer does not collect, store or sell any personal data. Everything the app remembers stays on your phone.</p>
+<p>SkyGrump has no accounts, no ads, no analytics and no tracking. The developer does not store or sell any personal data. Everything the app remembers stays on your phone. The developer&#x27;s only server (the warning-region lookup described below) sees rounded coordinates of a place once and keeps nothing.</p>
 <h2>Location</h2>
 <p>If you tap &quot;Use current location&quot;, the app asks for your approximate (coarse) location. It is used only to show the weather where you are and to name the place. Precise location and background location are never requested. The location is read only while the app is open.</p>
 <h2>Weather data (MET Norway)</h2>
 <p>To get a forecast, the app sends the coordinates of the selected place, rounded to 4 decimals, to the MET Norway weather API (api.met.no). Requests also include the app name and version and a contact address, as MET Norway requires. MET Norway&#x27;s privacy statement: <a href="https://www.met.no/en/about-us/privacy">https://www.met.no/en/about-us/privacy</a></p>
 <h2>Official warnings (Germany)</h2>
 <p>For places in Germany, the app asks Deutscher Wetterdienst (DWD) for official weather warnings and for rain radar data (the radar map and the rain expected at the place in the next 2 hours). It sends the coordinates of the selected place, rounded to 4 decimals, to the DWD map service (maps.dwd.de), together with the app name and a contact address. DWD&#x27;s privacy information: <a href="https://www.dwd.de/EN/service/dataprotection/dataprotection_node.html">https://www.dwd.de/EN/service/dataprotection/dataprotection_node.html</a></p>
+<h2>Official warnings (rest of Europe)</h2>
+<p>For places in Europe outside Germany, the app shows official warnings from MeteoAlarm (EUMETNET), published by each country&#x27;s national weather service. To learn which warning region a place is in, the app sends the coordinates of the place, rounded to 2 decimals (about 1 km), once to the developer&#x27;s region service. The service only answers with the region code. It does not log or store the coordinates, and it has no other data about you. Requests reach it over an encrypted connection through Tailscale&#x27;s network. The answer is kept on your phone for 90 days. The warnings themselves are then downloaded for the whole country from feeds.meteoalarm.org, without any coordinates, together with the app name and a contact address. MeteoAlarm&#x27;s privacy information: <a href="https://meteoalarm.org/en/live/page/privacy-notice">https://meteoalarm.org/en/live/page/privacy-notice</a></p>
 <h2>City search</h2>
 <p>When you search for a city, the app uses Android&#x27;s built-in geocoding service. On most phones this sends the text you type to Google to find matching places. Google&#x27;s privacy policy applies: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <h2>Purchases</h2>
-<p>SkyGrump Pro is sold through Google Play. Payments are handled entirely by Google. The app only learns whether you own Pro; it never sees your payment details. Google Play&#x27;s terms and privacy policy apply.</p>
+<p>SkyGrump Pro is sold through Google Play. Payments are handled entirely by Google. The app only learns whether you own Pro; it never sees your payment details. Google Play&#x27;s terms and privacy policy apply. Promo codes for Pro are redeemed by Google Play; the app only sees that you now own Pro.</p>
 <h2>Wear OS watch</h2>
 <p>If you use SkyGrump on a Wear OS watch, the phone sends the current weather, the place name and its coordinates to your watch through Wear OS (Google Play services), so the watch can show the weather and compute sunrise and sunset. This data is only used on the watch.</p>
 <h2>Sharing</h2>
@@ -34,7 +36,7 @@ a{color:#fff}
 <h2>Notifications and widgets</h2>
 <p>Rain alerts, frost alerts, the morning briefing and widgets are created on your phone from the downloaded forecast. Nothing is sent anywhere to produce them.</p>
 <h2>What is stored on your phone</h2>
-<p>Your saved places, the last downloaded forecast, sunrise and sunset times, your settings and the recent lines Gus said. This data stays on your device. Android&#x27;s own backup may include it if you have backup turned on. Uninstalling the app or clearing its data deletes all of it.</p>
+<p>Your saved places, the last downloaded forecast, sunrise and sunset times, the warning region of each place, your settings, your daily streak, Gus&#x27;s wardrobe and companion, and the recent lines Gus said. This data stays on your device. Android&#x27;s own backup may include it if you have backup turned on. Uninstalling the app or clearing its data deletes all of it.</p>
 <h2>Children</h2>
 <p>The app does not collect personal data from anyone, including children.</p>
 <h2>Changes</h2>
@@ -44,20 +46,22 @@ a{color:#fff}
 </div>
 <div class="card" id="de" lang="de">
 <h1>SkyGrump Datenschutzerklärung</h1>
-<p class="date">Gültig ab: 2. November 2026</p>
+<p class="date">Gültig ab: 15. Dezember 2026</p>
 <p>SkyGrump („die App“) ist eine Wetter-App eines unabhängigen Entwicklers, Teodor. Kontakt: qkuchdev@gmail.com</p>
 <h2>Kurz gesagt</h2>
-<p>SkyGrump hat keine Konten, keine Werbung, keine Analyse und kein Tracking. Der Entwickler erhebt, speichert oder verkauft keine personenbezogenen Daten. Alles, was sich die App merkt, bleibt auf deinem Handy.</p>
+<p>SkyGrump hat keine Konten, keine Werbung, keine Analyse und kein Tracking. Der Entwickler speichert oder verkauft keine personenbezogenen Daten. Alles, was sich die App merkt, bleibt auf deinem Handy. Der einzige Server des Entwicklers (die unten beschriebene Abfrage der Warnregion) sieht einmal die gerundeten Koordinaten eines Ortes und speichert nichts.</p>
 <h2>Standort</h2>
 <p>Wenn du auf „Aktuellen Standort verwenden“ tippst, fragt die App nach deinem ungefähren Standort. Er wird nur verwendet, um das Wetter dort anzuzeigen und den Ort zu benennen. Ein genauer Standort und der Standort im Hintergrund werden nie angefordert. Der Standort wird nur gelesen, solange die App geöffnet ist.</p>
 <h2>Wetterdaten (MET Norway)</h2>
 <p>Für die Vorhersage sendet die App die auf 4 Nachkommastellen gerundeten Koordinaten des gewählten Ortes an die Wetter-API von MET Norway (api.met.no). Die Anfragen enthalten außerdem App-Name, Version und eine Kontaktadresse, wie MET Norway es verlangt. Datenschutzerklärung von MET Norway: <a href="https://www.met.no/en/about-us/privacy">https://www.met.no/en/about-us/privacy</a></p>
 <h2>Amtliche Warnungen und Regenradar (Deutschland)</h2>
 <p>Für Orte in Deutschland fragt die App beim Deutschen Wetterdienst (DWD) amtliche Unwetterwarnungen und Radardaten ab (Radarkarte und der in den nächsten 2 Stunden erwartete Regen am Ort). Dazu sendet sie die auf 4 Nachkommastellen gerundeten Koordinaten des gewählten Ortes an den Kartendienst des DWD (maps.dwd.de), zusammen mit App-Name und Kontaktadresse. Datenschutzhinweise des DWD: <a href="https://www.dwd.de/DE/service/datenschutz/datenschutz_node.html">https://www.dwd.de/DE/service/datenschutz/datenschutz_node.html</a></p>
+<h2>Amtliche Warnungen (übriges Europa)</h2>
+<p>Für Orte in Europa außerhalb Deutschlands zeigt die App amtliche Warnungen von MeteoAlarm (EUMETNET), herausgegeben vom nationalen Wetterdienst des jeweiligen Landes. Um herauszufinden, in welcher Warnregion ein Ort liegt, sendet die App die auf 2 Nachkommastellen (etwa 1 km) gerundeten Koordinaten des Ortes einmal an den Regionsdienst des Entwicklers. Der Dienst antwortet nur mit dem Regionscode. Er protokolliert und speichert die Koordinaten nicht und hat keine weiteren Daten über dich. Die Anfragen erreichen ihn verschlüsselt über das Netz von Tailscale. Die Antwort bleibt 90 Tage auf deinem Handy. Die Warnungen selbst werden danach für das ganze Land von feeds.meteoalarm.org geladen, ohne Koordinaten, zusammen mit App-Name und Kontaktadresse. Datenschutzhinweise von MeteoAlarm: <a href="https://meteoalarm.org/en/live/page/privacy-notice">https://meteoalarm.org/en/live/page/privacy-notice</a></p>
 <h2>Ortssuche</h2>
 <p>Wenn du nach einer Stadt suchst, nutzt die App den eingebauten Geocoding-Dienst von Android. Auf den meisten Handys wird dabei der eingegebene Text an Google gesendet, um passende Orte zu finden. Es gilt die Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <h2>Käufe</h2>
-<p>SkyGrump Pro wird über Google Play verkauft. Die Zahlung wird vollständig von Google abgewickelt. Die App erfährt nur, ob du Pro besitzt, und sieht nie deine Zahlungsdaten. Es gelten die Bedingungen und die Datenschutzerklärung von Google Play.</p>
+<p>SkyGrump Pro wird über Google Play verkauft. Die Zahlung wird vollständig von Google abgewickelt. Die App erfährt nur, ob du Pro besitzt, und sieht nie deine Zahlungsdaten. Es gelten die Bedingungen und die Datenschutzerklärung von Google Play. Aktionscodes für Pro werden bei Google Play eingelöst; die App sieht nur, dass du jetzt Pro besitzt.</p>
 <h2>Wear-OS-Uhr</h2>
 <p>Wenn du SkyGrump auf einer Wear-OS-Uhr nutzt, sendet das Handy das aktuelle Wetter, den Ortsnamen und dessen Koordinaten über Wear OS (Google-Play-Dienste) an deine Uhr, damit sie das Wetter anzeigen und Sonnenauf- und -untergang berechnen kann. Diese Daten werden nur auf der Uhr verwendet.</p>
 <h2>Teilen</h2>
@@ -65,7 +69,7 @@ a{color:#fff}
 <h2>Benachrichtigungen und Widgets</h2>
 <p>Regen- und Frostalarm, Morgenbriefing und Widgets werden auf deinem Handy aus der geladenen Vorhersage erstellt. Dafür wird nichts versendet.</p>
 <h2>Was auf deinem Handy gespeichert wird</h2>
-<p>Deine gespeicherten Orte, die zuletzt geladene Vorhersage, Sonnenauf- und -untergangszeiten, deine Einstellungen und die letzten Sprüche von Gus. Diese Daten bleiben auf deinem Gerät. Die Android-Sicherung kann sie enthalten, wenn du sie eingeschaltet hast. Deinstallieren oder „Daten löschen“ entfernt alles.</p>
+<p>Deine gespeicherten Orte, die zuletzt geladene Vorhersage, Sonnenauf- und -untergangszeiten, die Warnregion jedes Ortes, deine Einstellungen, deine Tagesserie, Gus&#x27; Garderobe und Begleiter sowie die letzten Sprüche von Gus. Diese Daten bleiben auf deinem Gerät. Die Android-Sicherung kann sie enthalten, wenn du sie eingeschaltet hast. Deinstallieren oder „Daten löschen“ entfernt alles.</p>
 <h2>Kinder</h2>
 <p>Die App erhebt von niemandem personenbezogene Daten, auch nicht von Kindern.</p>
 <h2>Änderungen</h2>
@@ -75,20 +79,22 @@ a{color:#fff}
 </div>
 <div class="card" id="ro" lang="ro">
 <h1>Politica de confidențialitate SkyGrump</h1>
-<p class="date">În vigoare din: 2 noiembrie 2026</p>
+<p class="date">În vigoare din: 15 decembrie 2026</p>
 <p>SkyGrump („aplicația”) este o aplicație meteo făcută de un dezvoltator independent, Teodor. Contact: qkuchdev@gmail.com</p>
 <h2>Pe scurt</h2>
-<p>SkyGrump nu are conturi, reclame, analiză sau urmărire. Dezvoltatorul nu colectează, nu stochează și nu vinde date personale. Tot ce reține aplicația rămâne pe telefonul tău.</p>
+<p>SkyGrump nu are conturi, reclame, analiză sau urmărire. Dezvoltatorul nu stochează și nu vinde date personale. Tot ce reține aplicația rămâne pe telefonul tău. Singurul server al dezvoltatorului (căutarea regiunii de avertizare, descrisă mai jos) vede o singură dată coordonatele rotunjite ale unui loc și nu păstrează nimic.</p>
 <h2>Locația</h2>
 <p>Dacă apeși „Folosește locația curentă”, aplicația îți cere locația aproximativă. Ea este folosită doar ca să arate vremea unde ești și să numească locul. Locația exactă și locația în fundal nu sunt cerute niciodată. Locația este citită doar cât timp aplicația e deschisă.</p>
 <h2>Date meteo (MET Norway)</h2>
 <p>Pentru prognoză, aplicația trimite coordonatele locului ales, rotunjite la 4 zecimale, către API-ul meteo MET Norway (api.met.no). Cererile includ și numele și versiunea aplicației și o adresă de contact, așa cum cere MET Norway. Declarația de confidențialitate MET Norway: <a href="https://www.met.no/en/about-us/privacy">https://www.met.no/en/about-us/privacy</a></p>
 <h2>Avertizări oficiale și radar de ploaie (Germania)</h2>
 <p>Pentru locurile din Germania, aplicația cere de la Deutscher Wetterdienst (DWD) avertizările meteo oficiale și datele radar (harta radar și ploaia așteptată în locul respectiv în următoarele 2 ore). Pentru asta trimite coordonatele locului ales, rotunjite la 4 zecimale, către serviciul de hărți DWD (maps.dwd.de), împreună cu numele aplicației și o adresă de contact. Informații DWD despre protecția datelor: <a href="https://www.dwd.de/EN/service/dataprotection/dataprotection_node.html">https://www.dwd.de/EN/service/dataprotection/dataprotection_node.html</a></p>
+<h2>Avertizări oficiale (restul Europei)</h2>
+<p>Pentru locurile din Europa din afara Germaniei, aplicația arată avertizările oficiale de la MeteoAlarm (EUMETNET), emise de serviciul meteo național al fiecărei țări. Ca să afle în ce regiune de avertizare se află un loc, aplicația trimite o singură dată coordonatele locului, rotunjite la 2 zecimale (aproximativ 1 km), către serviciul de regiuni al dezvoltatorului. Serviciul răspunde doar cu codul regiunii. Nu înregistrează și nu păstrează coordonatele și nu are alte date despre tine. Cererile ajung la el criptat, prin rețeaua Tailscale. Răspunsul rămâne pe telefon 90 de zile. Avertizările propriu-zise se descarcă apoi pentru toată țara de la feeds.meteoalarm.org, fără coordonate, împreună cu numele aplicației și o adresă de contact. Informații MeteoAlarm despre protecția datelor: <a href="https://meteoalarm.org/en/live/page/privacy-notice">https://meteoalarm.org/en/live/page/privacy-notice</a></p>
 <h2>Căutarea orașelor</h2>
 <p>Când cauți un oraș, aplicația folosește serviciul de geocodare integrat în Android. Pe majoritatea telefoanelor, textul tastat este trimis la Google ca să găsească locurile potrivite. Se aplică politica de confidențialitate Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <h2>Cumpărături</h2>
-<p>SkyGrump Pro se vinde prin Google Play. Plata este gestionată în întregime de Google. Aplicația află doar dacă ai Pro și nu vede niciodată datele tale de plată. Se aplică termenii și politica de confidențialitate Google Play.</p>
+<p>SkyGrump Pro se vinde prin Google Play. Plata este gestionată în întregime de Google. Aplicația află doar dacă ai Pro și nu vede niciodată datele tale de plată. Se aplică termenii și politica de confidențialitate Google Play. Codurile promoționale pentru Pro se folosesc prin Google Play; aplicația vede doar că acum ai Pro.</p>
 <h2>Ceasul Wear OS</h2>
 <p>Dacă folosești SkyGrump pe un ceas Wear OS, telefonul trimite vremea curentă, numele locului și coordonatele lui către ceas prin Wear OS (serviciile Google Play), ca ceasul să poată arăta vremea și să calculeze răsăritul și apusul. Datele sunt folosite doar pe ceas.</p>
 <h2>Distribuirea</h2>
@@ -96,7 +102,7 @@ a{color:#fff}
 <h2>Notificări și widgeturi</h2>
 <p>Alertele de ploaie și îngheț, rezumatul de dimineață și widgeturile sunt create pe telefonul tău din prognoza descărcată. Pentru ele nu se trimite nimic nicăieri.</p>
 <h2>Ce se păstrează pe telefon</h2>
-<p>Locurile salvate, ultima prognoză descărcată, orele de răsărit și apus, setările tale și ultimele replici ale lui Gus. Aceste date rămân pe dispozitiv. Backupul Android le poate include dacă îl ai activat. Dezinstalarea aplicației sau ștergerea datelor ei le șterge pe toate.</p>
+<p>Locurile salvate, ultima prognoză descărcată, orele de răsărit și apus, regiunea de avertizare a fiecărui loc, setările tale, seria zilnică, garderoba și companionul lui Gus și ultimele replici ale lui Gus. Aceste date rămân pe dispozitiv. Backupul Android le poate include dacă îl ai activat. Dezinstalarea aplicației sau ștergerea datelor ei le șterge pe toate.</p>
 <h2>Copii</h2>
 <p>Aplicația nu colectează date personale de la nimeni, inclusiv de la copii.</p>
 <h2>Modificări</h2>
